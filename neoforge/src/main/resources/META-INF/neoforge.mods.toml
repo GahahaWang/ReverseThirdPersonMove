@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "reverset_third_person_move"
+version = "${version}"
+displayName = "Reverse Third-Person Move"
+authors = "Gahaha"
+description = '''
+Reverses movement controls and camera pitch when in front-facing third-person view for more intuitive gameplay.
+'''
+logoFile = "assets/reverset_third_person_move/icon.png"
+
+[[dependencies.reverset_third_person_move]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.reverset_third_person_move]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,)"
+ordering = "NONE"
+side = "CLIENT"
+
+
+[[mixins]]
+config = "reverset_third_person_move.mixins.json"

@@ -1,0 +1,33 @@
+{
+    "schemaVersion": 1,
+    "id": "reverset_third_person_move",
+    "version": "${version}",
+    "name": "Reverse Third-Person Move",
+    "description": "Reverses movement controls and camera pitch when in front-facing third-person view for more intuitive gameplay.",
+    "authors": [
+        "Gahaha"
+    ],
+    "contact": {
+        "homepage": ""
+    },
+    "license": "MIT",
+    "icon": "assets/reverset_third_person_move/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+        ],
+        "client": [
+        ]
+    },
+    "mixins": [
+        "reverset_third_person_move.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": "*",
+        "minecraft": ">=1.21",
+        "java": "*"
+    },
+    "suggests": {
+        "another-mod": "*"
+    }
+}

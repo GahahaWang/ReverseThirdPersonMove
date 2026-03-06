@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "cc.gahaha.RTPM.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "minVersion": "0.8",
+    "client": [
+        "KeyMappingMixin",
+        "MouseHandlerMixin"
+    ],
+    "mixins": [
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
