@@ -1,32 +1,27 @@
-modLoader = "javafml"
-loaderVersion = "[2,)"
-#issueTrackerURL = ""
-license = "MIT"
+modLoader="javafml"
+license="${mod_license}"
 
 [[mods]]
-modId = "reverset_third_person_move"
-version = "${version}"
-displayName = "Reverse Third-Person Move"
-authors = "Gahaha"
-description = '''
-Reverses movement controls and camera pitch when in front-facing third-person view for more intuitive gameplay.
-'''
-logoFile = "assets/reverset_third_person_move/icon.png"
-
-[[dependencies.reverset_third_person_move]]
-modId = "neoforge"
-type = "required"
-versionRange = "[21,)"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.reverset_third_person_move]]
-modId = "minecraft"
-type = "required"
-versionRange = "[1.21,)"
-ordering = "NONE"
-side = "CLIENT"
-
+    modId="${mod_id}"
+    version="${mod_version}"
+    displayName="${mod_name}"
+    logoFile="${mod_icon}"
+    authors="${mod_author}"
+    description='''${mod_description}'''
 
 [[mixins]]
-config = "reverset_third_person_move.mixins.json"
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neoforge_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

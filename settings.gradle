@@ -1,14 +1,21 @@
 pluginManagement {
     repositories {
-        maven { url "https://maven.fabricmc.net/" }
-        maven { url "https://maven.architectury.dev/" }
-        maven { url "https://files.minecraftforge.net/maven/" }
         gradlePluginPortal()
+        mavenCentral()
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        maven {
+            name = 'RelativityMC'
+            url = 'https://repo.codemc.io/repository/relativitymc/'
+        }
     }
 }
 
 rootProject.name = 'ReverseThirdPersonMove'
 
-include 'common'
-include 'fabric'
-include 'neoforge'
+include('common')
+include('fabric')
+include('forge')
+include('neoforge')

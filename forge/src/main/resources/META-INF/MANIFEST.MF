@@ -1,0 +1,2 @@
+Automatic-Module-Name: reverse_third_person_move.forge
+MixinConfigs: reverse_third_person_move.mixins.json
